@@ -115,7 +115,7 @@ blockquote p{margin-top:12px;font-size:15px;line-height:1.75;color:var(--mut)}
 .callout{background:#141414;color:#fff;border-radius:22px;padding:24px 26px}
 .callout b{color:var(--lime);display:block;margin-bottom:6px;font-size:14px;letter-spacing:.04em}
 .callout p{font-size:17px;line-height:1.7}
-.weeks{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
 .wk{border-radius:20px;padding:20px;background:#fff;border:1.5px solid var(--line)}
 .wk:first-child{background:var(--c);border-color:var(--c);color:#fff}
 .wk small{font-size:12px;opacity:.75}.wk b{display:block;font-size:24px;font-weight:900;margin-top:6px;line-height:1.2}
