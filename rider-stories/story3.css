@@ -170,8 +170,13 @@ footer{padding:30px 0 60px;font-size:13px;color:var(--mut)}
 
 /* ---------- hub (index) ---------- */
 .cnav .w>b:first-child{border-left:0;padding-left:0}
-.hero.hub .hg{grid-template-columns:1fr 1.05fr}
-.hubimg img{border-radius:28px;box-shadow:0 30px 60px -28px rgba(20,30,60,.45);transform:rotate(1deg)}
+.hero.hub{padding:44px 0 30px}
+.hero.hub .hg{grid-template-columns:.9fr 1.2fr;gap:44px}
+.hero.hub h1{font-size:clamp(38px,4.6vw,68px);line-height:1.02}
+.hero.hub h1 .l{white-space:nowrap}
+.hero.hub .lede{margin-top:18px;font-size:18px;line-height:1.65}
+.hero.hub .counter{margin-top:20px}.hero.hub .hbtns{margin-top:18px}
+.hubimg img{width:100%;border-radius:28px;box-shadow:0 30px 60px -28px rgba(20,30,60,.45)}
 .counter{display:flex;align-items:center;gap:16px;margin-top:26px}
 .counter b{font-size:54px;font-weight:900;line-height:1}.counter b span{font-size:22px;color:#B0A99E}
 .counter small{color:var(--mut);font-size:14px;max-width:160px;line-height:1.4}
@@ -201,4 +206,4 @@ footer{padding:30px 0 60px;font-size:13px;color:var(--mut)}
 .join3 h2{margin-top:6px}.join3 p{margin-left:0}
 .mailline{margin-top:18px!important;font-size:15px!important}.mailline a{color:#C8FF3D;font-weight:700;text-decoration:underline}
 @media(max-width:920px){.hero.hub .hg{grid-template-columns:1fr}.sgrid3{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.sgrid3{grid-template-columns:1fr}}
+@media(max-width:560px){.sgrid3{grid-template-columns:1fr}.hero.hub h1 .l{white-space:normal}}
