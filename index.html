@@ -134,7 +134,7 @@ footer{text-align:center;padding:24px 20px 40px;color:#8492A6;font-size:12px}
     <div class="chips"><span>目前支持单板滑雪</span></div>
   </div>
 </header>
-<nav class="toc"><a href="#iq">Heygo IQ</a><a href="#run">Run Report</a><a href="#day">Day Report</a><a href="#segment">Segment 分析</a><a href="#metrics">进阶指标</a><a href="#turn">弯型</a><a href="#track">完整弯型复现</a><a href="#chat">Chatbot</a><a href="#voice">实时语音</a></nav>
+<nav class="toc"><a href="#iq">Heygo IQ</a><a href="#run">Run Report</a><a href="#day">Day Report</a><a href="#segment">Segment 分析</a><a href="#metrics">进阶指标</a><a href="#turn">弯型</a><a href="#track">完整弯型复现</a><a href="#chat">Chatbot</a><a href="#training">训练目标</a><a href="#voice">实时语音</a></nav>
 <main>
 <p class="tabs">App 三个入口：首页（回看每天每趟）· Go（滑行 + 对话）· 我的（个人数据）</p>
 
@@ -173,7 +173,7 @@ footer{text-align:center;padding:24px 20px 40px;color:#8492A6;font-size:12px}
     <p class="what">一整天的滑行总结。</p></div>
     <dl>
       <dt>怎么用</dt><dd>当天的总距离、落差、最高速度、最大刃角和最佳一趟；Heygo IQ 分布（可和前几天对比）；四个维度在各趟之间的变化曲线；再加上今日亮点、主要问题和下次训练建议。收工后看，今天练得怎么样一目了然。</dd>
-      <dt>在哪里</dt><dd class="where">首页 → 雪迹里点某一天 → 「生成日报」（每天一次）；Go 页面也会推送日报卡片。</dd>
+      <dt>在哪里</dt><dd class="where">首页 → 雪迹里点某一天 → 「生成日报」。白天随时提前看，有新滑行后可以「更新日报」，当晚自动生成当天完整日报；Go 页面也会推送日报卡片。</dd>
     </dl>
     
     
@@ -197,16 +197,16 @@ footer{text-align:center;padding:24px 20px 40px;color:#8492A6;font-size:12px}
 <section class="feat wide" id="metrics">
   <div class="txt">
     <div class="head"><div class="num">05</div>
-    <h2>进阶指标<span class="tag">4 个维度 · 13 项</span></h2>
-    <p class="what">Heygo IQ 背后的明细：13 项进阶指标，按四个维度归类。</p></div>
+    <h2>进阶指标<span class="tag">4 个维度 · 15 项</span></h2>
+    <p class="what">Heygo IQ 背后的明细：15 项进阶指标，按四个维度归类。</p></div>
     <dl>
-      <dt>怎么用</dt><dd>IQ 告诉你「多少分」，进阶指标告诉你「差在哪」。每个维度都能展开看具体指标和说明。</dd>
+      <dt>怎么用</dt><dd>IQ 告诉你「多少分」，进阶指标告诉你「差在哪」。每个维度都能展开看具体指标；每项指标都配有释义、动态示意图和目标值，高分和低分分别是什么样一看就懂。雷达图可以切换「当前 / 进阶」，看清你和下一档水平还差在哪。</dd>
       <dt>在哪里</dt><dd class="where">片段详情页的雷达图，点任一维度展开。</dd>
     </dl>
     
-    <div class="dims"><div class="dim"><div class="dim-h"><b>时机</b><span>Timing</span></div><p>换刃和立刃建立的时机</p><ul><li>提前换刃</li><li>立刃速度</li><li>换刃减压</li></ul></div><div class="dim"><div class="dim-h"><b>施压</b><span>Pressure</span></div><p>弯中施压和释放是否稳定顺畅</p><ul><li>施压质量</li><li>离心力</li><li>弯型闭合</li><li>转向速度</li></ul></div><div class="dim"><div class="dim-h"><b>流畅度</b><span>Flow</span></div><p>立刃角度和节奏衔接得顺不顺</p><ul><li>立刃流畅度</li><li>节奏</li><li>弯型</li></ul></div><div class="dim"><div class="dim-h"><b>相似度</b><span>Similarity</span></div><p>前刃弯和后刃弯像不像</p><ul><li>速度相似度</li><li>立刃相似度</li><li>转弯半径相似度</li></ul></div></div>
+    <div class="dims"><div class="dim"><div class="dim-h"><b>时机</b><span>Timing</span></div><p>换刃和立刃建立的时机</p><ul><li>提前换刃</li><li>立刃速度</li><li>换刃减压</li></ul></div><div class="dim"><div class="dim-h"><b>施压</b><span>Pressure</span></div><p>弯中施压和释放是否稳定顺畅</p><ul><li>施压质量</li><li>离心力</li><li>弯型闭合</li><li>转向速度</li></ul></div><div class="dim"><div class="dim-h"><b>流畅度</b><span>Flow</span></div><p>立刃角度和节奏衔接得顺不顺</p><ul><li>立刃流畅度</li><li>节奏</li><li>弯型</li></ul></div><div class="dim"><div class="dim-h"><b>相似度</b><span>Similarity</span></div><p>前刃弯和后刃弯像不像</p><ul><li>速度相似度</li><li>立刃相似度</li><li>转弯半径相似度</li><li>前刃相似度</li><li>后刃相似度</li></ul></div></div>
   </div>
-  <div class="media"><div class="stage multi" style="--n:4"><div class="row"><figure class="ph"><figcaption>时机 Timing</figcaption><img src="assets/r-m-timing-zh.webp" alt="时机 Timing" loading="lazy" width="398" height="742"></figure><figure class="ph"><figcaption>施压 Pressure</figcaption><img src="assets/r-m-pressure-zh.webp" alt="施压 Pressure" loading="lazy" width="398" height="742"></figure><figure class="ph"><figcaption>流畅度 Flow</figcaption><img src="assets/r-m-flow-zh.webp" alt="流畅度 Flow" loading="lazy" width="398" height="742"></figure><figure class="ph"><figcaption>相似度 Similarity</figcaption><img src="assets/r-m-similarity-zh.webp" alt="相似度 Similarity" loading="lazy" width="398" height="742"></figure></div></div><p class="hint">左右滑动查看 4 个维度 →</p></div>
+  <div class="media"><div class="stage multi" style="--n:5"><div class="row"><figure class="ph"><figcaption>时机 Timing</figcaption><img src="assets/r-m-timing-zh.webp" alt="时机 Timing" loading="lazy" width="398" height="742"></figure><figure class="ph"><figcaption>施压 Pressure</figcaption><img src="assets/r-m-pressure-zh.webp" alt="施压 Pressure" loading="lazy" width="398" height="742"></figure><figure class="ph"><figcaption>流畅度 Flow</figcaption><img src="assets/r-m-flow-zh.webp" alt="流畅度 Flow" loading="lazy" width="398" height="742"></figure><figure class="ph"><figcaption>相似度 Similarity</figcaption><img src="assets/r-m-similarity-zh.webp" alt="相似度 Similarity" loading="lazy" width="398" height="742"></figure><figure class="ph"><figcaption>指标释义</figcaption><img src="assets/r-metric-explain-zh.webp" alt="指标释义" loading="lazy" width="398" height="742"></figure></div></div><p class="hint">左右滑动查看 4 个维度与指标释义 →</p></div>
 </section>
 <section class="feat" id="turn">
   <div class="txt">
@@ -245,21 +245,34 @@ footer{text-align:center;padding:24px 20px 40px;color:#8492A6;font-size:12px}
       <dt>怎么用</dt><dd>不用找，内容会自己来：出发前一张简报，每趟滑完推送报告和这一趟的最佳弯型，滑行中教练在耳边的提醒也会同步成卡片。想深入就直接问，比如「后刃弯总收不住怎么办？」「下一趟练什么？」。它看得到你每一趟、每一天的数据，也记得之前聊过什么，回答针对你本人，并给出马上能去练的方法。</dd>
       <dt>在哪里</dt><dd class="where">底部 Go 页面就是对话界面，滑行中也能看、能问；某一天、某一趟、某个片段的详情页点「和教练聊聊」，会带着这段滑行一起问。</dd>
     </dl>
-    <div class="mods m4"><div class="mod"><div class="mod-h"><b>主动推送弯型</b><span>滑完一趟，弯已经画好送到你面前</span></div><ul><li><b>第 N 趟最佳轨迹</b>每趟结束后自动推送一张卡片：把这一趟最好的一组弯画成轨迹，附转弯次数、最高时速、最大立刃。</li><li><b>点开看完整轨迹</b>点卡片进入这一段的完整弯型复现，一个弯一个弯地看。</li></ul></div><div class="mod"><div class="mod-h"><b>教练语音同步到对话</b><span>耳边听过的，回头还能再看</span></div><ul><li><b>问题提醒</b>滑行中发现问题，教练在耳机里提醒你，对话里同时留一张「教练语音」卡片，带时间和原话。</li><li><b>进步反馈</b>你改过来了，教练第一时间告诉你，这句话也记在对话里。</li></ul></div><div class="mod"><div class="mod-h"><b>有问必答的教学</b><span>结合你的数据，讲原因也给练法</span></div><ul><li><b>先讲为什么</b>根据你今天的滑行说清问题出在哪，不讲空话。</li><li><b>再给练法</b>给出具体练习和分步动作，并告诉你做对了是什么感觉。</li></ul></div><div class="mod"><div class="mod-h"><b>主动报告与提醒</b><span>一天的节奏，它帮你记着</span></div><ul><li><b>出发前简报</b>开滑时回顾上次的情况，告诉你今天的重点和一个动作要领。</li><li><b>单趟报告</b>每趟结束推送报告卡片：Heygo IQ、核心数据、下一趟练什么，还有对应的练习视频。</li><li><b>里程碑与关怀</b>速度、距离等破纪录时推送里程碑卡片；摔倒后问一句你还好吗。</li></ul></div></div>
+    <div class="mods m4"><div class="mod"><div class="mod-h"><b>主动推送弯型</b><span>滑完一趟，弯已经画好送到你面前</span></div><ul><li><b>第 N 趟最佳轨迹</b>每趟结束后自动推送一张卡片：把这一趟最好的一组弯画成轨迹，附转弯次数、最高时速、最大立刃。</li><li><b>点开看完整轨迹</b>点卡片进入这一段的完整弯型复现，一个弯一个弯地看。</li></ul></div><div class="mod"><div class="mod-h"><b>教练语音同步到对话</b><span>耳边听过的，回头还能再看</span></div><ul><li><b>问题提醒</b>滑行中发现问题，教练在耳机里提醒你，对话里同时留一张「教练语音」卡片，带时间和原话。</li><li><b>进步反馈</b>你改过来了，教练第一时间告诉你，这句话也记在对话里。</li></ul></div><div class="mod"><div class="mod-h"><b>有问必答的教学</b><span>结合你的数据，讲原因也给练法</span></div><ul><li><b>先讲为什么</b>根据你今天的滑行说清问题出在哪，不讲空话。</li><li><b>再给练法</b>给出具体练习和分步动作，并告诉你做对了是什么感觉。</li><li><b>教学视频</b>问一个动作怎么做，示范视频直接推到对话里。</li><li><b>接着问</b>回答下方给出你可能想接着问的问题；报告里的任意一段话，选中就能直接问。</li></ul></div><div class="mod"><div class="mod-h"><b>主动报告与提醒</b><span>一天的节奏，它帮你记着</span></div><ul><li><b>出发前简报</b>开滑时回顾上次的情况，告诉你今天的重点和一个动作要领。</li><li><b>单趟报告</b>每趟结束推送报告卡片：Heygo IQ、核心数据、下一趟练什么，还有对应的练习视频。</li><li><b>里程碑与关怀</b>速度、距离等破纪录时推送里程碑卡片；摔倒后问一句你还好吗。</li></ul></div></div>
   </div>
   <div class="media"><div class="stage multi" style="--n:5"><div class="row"><figure class="ph"><figcaption>主动推送 · 最佳弯型</figcaption><img src="assets/r-chatturn-zh.webp" alt="主动推送 · 最佳弯型" loading="lazy" width="398" height="742"></figure><figure class="ph"><figcaption>教练语音 · 同步到对话</figcaption><img src="assets/r-chatvoice-zh.webp" alt="教练语音 · 同步到对话" loading="lazy" width="398" height="742"></figure><figure class="ph"><figcaption>提问 · 教学回答</figcaption><img src="assets/r-chatteach-zh.webp" alt="提问 · 教学回答" loading="lazy" width="398" height="742"></figure><figure class="ph"><figcaption>出发前简报 · 单趟报告</figcaption><img src="assets/r-chatbrief-zh.webp" alt="出发前简报 · 单趟报告" loading="lazy" width="398" height="742"></figure><figure class="ph"><figcaption>里程碑 · 滑行中提问</figcaption><img src="assets/r-chatride-zh.webp" alt="里程碑 · 滑行中提问" loading="lazy" width="398" height="742"></figure></div></div><p class="hint">左右滑动查看更多界面 →</p></div>
 </section>
-<section class="feat wide" id="voice">
+<section class="feat wide" id="training">
   <div class="txt">
     <div class="head"><div class="num">09</div>
+    <h2>训练目标<span class="tag">一次练好一个动作</span></h2>
+    <p class="what">Heygo 从你最近的滑行里挑出当下最值得练的一个动作，从滑行前、滑行中到滑完，陪你一直练到练成。</p></div>
+    <dl>
+      <dt>怎么用</dt><dd>教练在对话里推荐一个训练目标，比如「提前立刃」「圆滑弯形」「渐进立刃」，附动作讲解和练法；不想练这个可以换一个。确认开练后，每趟出发前给你练习要点，停稳时在耳机里告诉你这趟练得怎么样，每趟结束推送一张训练反馈卡：有没有达到目标线、比起点进步了多少。累计 3 趟达到目标线就算练成，不要求连续；练成后还可以继续巩固。</dd>
+      <dt>在哪里</dt><dd class="where">Go 页面的训练推荐卡片；「我的训练」里看每一趟的表现、变化曲线、里程碑和是否达标，随时回看动作讲解。</dd>
+    </dl>
+    <div class="mods"><div class="mod"><div class="mod-h"><b>推荐</b><span>从你的数据里来</span></div><ul><li><b>挑一个最该练的</b>根据近期滑行，挑出当下最影响你进步的一个动作，一次只练一个。</li><li><b>讲清楚怎么练</b>每个目标都有动作讲解、练法和教学视频。</li></ul></div><div class="mod"><div class="mod-h"><b>陪练</b><span>滑行中不打断你</span></div><ul><li><b>滑前要点</b>出发前提醒这一趟练什么。</li><li><b>停稳时提醒</b>停下来时在耳机里告诉你进步了还是要再找找感觉。</li></ul></div><div class="mod"><div class="mod-h"><b>反馈</b><span>进步看得见</span></div><ul><li><b>每趟训练反馈</b>这一趟的表现、离目标线还差多少。</li><li><b>我的训练</b>变化曲线、里程碑、第几趟达成，一目了然。</li></ul></div></div>
+  </div>
+  <div class="media"><div class="stage multi" style="--n:4"><div class="row"><figure class="ph"><figcaption>训练推荐</figcaption><img src="assets/r-train-rec-zh.webp" alt="训练推荐" loading="lazy" width="398" height="742"></figure><figure class="ph"><figcaption>训练反馈</figcaption><img src="assets/r-train-feedback-zh.webp" alt="训练反馈" loading="lazy" width="398" height="742"></figure><figure class="ph"><figcaption>我的训练</figcaption><img src="assets/r-train-record-zh.webp" alt="我的训练" loading="lazy" width="398" height="742"></figure><figure class="ph"><figcaption>动作讲解</figcaption><img src="assets/r-train-teach-zh.webp" alt="动作讲解" loading="lazy" width="398" height="742"></figure></div></div><p class="hint">左右滑动查看更多界面 →</p></div>
+</section>
+<section class="feat wide" id="voice">
+  <div class="txt">
+    <div class="head"><div class="num">10</div>
     <h2>实时语音<span class="tag">Heygo 语音功能</span></h2>
     <p class="what">滑行中戴上耳机，实时听到教练的声音。</p></div>
     <dl>
       <dt>怎么用</dt><dd>不用掏手机，教练就在耳边。分三个模块：Coach 帮你边滑边改，播报让你随时知道自己滑得怎么样，关怀在你一个人滑的时候照看你。</dd>
-      <dt>在哪里</dt><dd class="where">Go 页面开始滑行；教练模式可选 详细（认真练，提醒最多）/ 简洁（放松滑，只提要紧的）/ 静音（安静滑，练完再看）。</dd>
+      <dt>在哪里</dt><dd class="where">在设备弹窗或 Go 页面点「开始滑行」；教练模式可选 详细（认真练，提醒最多）/ 简洁（放松滑，只提要紧的）/ 静音（安静滑，练完再看）。</dd>
     </dl>
     
-    <div class="mods"><div class="mod"><div class="mod-h"><b>Coach</b><span>边滑边改，像教练在身边</span></div><ul><li><b>滑行问题提醒</b>发现问题时告诉你哪里不对、接下来试什么；等你停下来再说，不在转弯中打断你。</li><li><b>提醒后问题纠正</b>你改过来了，第一时间告诉你「这次对了」。</li><li><b>多次提醒问题无进步</b>同一个问题反复出现，换个角度再讲一次。</li><li><b>缆车读报告</b>坐缆车时把刚才这趟的报告读给你听。</li></ul></div><div class="mod"><div class="mod-h"><b>播报</b><span>不看手机，也知道自己滑得怎么样</span></div><ul><li><b>开始滑行</b>出发时一句开场，告诉你已经开始记录。</li><li><b>里程碑</b>转弯数、距离、趟数、速度、落差到了节点就报给你。</li><li><b>结束评语</b>一趟滑完，给一句总结。</li><li><b>设备电量提醒</b>设备电量低时提前提醒你。</li></ul></div><div class="mod"><div class="mod-h"><b>关怀</b><span>一个人滑，也有人照看</span></div><ul><li><b>摔倒提醒</b>摔了之后问一句「你还好吗」。</li><li><b>休息提醒</b>连续滑太久，提醒你歇一歇。</li></ul></div></div>
+    <div class="mods"><div class="mod"><div class="mod-h"><b>Coach</b><span>边滑边改，像教练在身边</span></div><ul><li><b>滑行问题提醒</b>发现问题时告诉你哪里不对、接下来试什么；等你停下来再说，不在转弯中打断你。</li><li><b>提醒后问题纠正</b>你改过来了，第一时间告诉你「这次对了」。</li><li><b>多次提醒问题无进步</b>同一个问题反复出现，换个角度再讲一次。</li><li><b>缆车读报告</b>坐缆车时把刚才这趟的报告读给你听。</li><li><b>训练进度</b>开了训练目标，停稳时告诉你这一趟练得怎么样。</li></ul></div><div class="mod"><div class="mod-h"><b>播报</b><span>不看手机，也知道自己滑得怎么样</span></div><ul><li><b>开始滑行</b>出发时一句开场，告诉你已经开始记录。</li><li><b>里程碑</b>转弯数、距离、趟数、速度、落差到了节点就报给你。</li><li><b>结束评语</b>一趟滑完，给一句总结。</li><li><b>设备电量提醒</b>设备电量低时提前提醒你。</li><li><b>佩戴提醒</b>设备装反时马上提醒你，不白滑一趟。</li></ul></div><div class="mod"><div class="mod-h"><b>关怀</b><span>一个人滑，也有人照看</span></div><ul><li><b>摔倒提醒</b>摔了之后问一句「你还好吗」。</li><li><b>休息提醒</b>连续滑太久，提醒你歇一歇。</li></ul></div></div>
   </div>
   <div class="media"><div class="stage" style="--n:1"><div class="row"><figure class="ph"><figcaption>教练模式</figcaption><img src="assets/r-voice-zh.webp" alt="教练模式" loading="lazy" width="398" height="742"></figure></div></div></div>
 </section>
@@ -275,7 +288,7 @@ footer{text-align:center;padding:24px 20px 40px;color:#8492A6;font-size:12px}
     <div class="chips"><span>Snowboarding only for now</span></div>
   </div>
 </header>
-<nav class="toc"><a href="#en-iq">Heygo IQ</a><a href="#en-run">Run Report</a><a href="#en-day">Day Report</a><a href="#en-segment">Segment Analysis</a><a href="#en-metrics">Advanced Metrics</a><a href="#en-turn">Turn Shape</a><a href="#en-track">Full Turn Replay</a><a href="#en-chat">Chatbot</a><a href="#en-voice">Real-Time Voice</a></nav>
+<nav class="toc"><a href="#en-iq">Heygo IQ</a><a href="#en-run">Run Report</a><a href="#en-day">Day Report</a><a href="#en-segment">Segment Analysis</a><a href="#en-metrics">Advanced Metrics</a><a href="#en-turn">Turn Shape</a><a href="#en-track">Full Turn Replay</a><a href="#en-chat">Chatbot</a><a href="#en-training">Training Goals</a><a href="#en-voice">Real-Time Voice</a></nav>
 <main>
 <p class="tabs">Three tabs: Home (look back at every day and run) · Go (ride + chat) · Profile (your stats)</p>
 
@@ -314,7 +327,7 @@ footer{text-align:center;padding:24px 20px 40px;color:#8492A6;font-size:12px}
     <p class="what">A wrap-up of your entire day on the mountain.</p></div>
     <dl>
       <dt>How it helps</dt><dd>Total distance, vert, max speed, max edge and your best run; your Heygo IQ spread compared with earlier days; how all four dimensions moved run by run; plus today’s wins, the big issue and what to train next session.</dd>
-      <dt>Where to find it</dt><dd class="where">Home → pick a day in Memories → “Generate Daily Report” (once per day). It also shows up on Go.</dd>
+      <dt>Where to find it</dt><dd class="where">Home → pick a day in Memories → “Generate Daily Report”. Preview it during the day, tap “Update report” after new runs, and the full report for the day is generated automatically that night. It also shows up on Go.</dd>
     </dl>
     
     
@@ -338,16 +351,16 @@ footer{text-align:center;padding:24px 20px 40px;color:#8492A6;font-size:12px}
 <section class="feat wide" id="en-metrics">
   <div class="txt">
     <div class="head"><div class="num">05</div>
-    <h2>Advanced Metrics<span class="tag">4 dimensions · 13 metrics</span></h2>
-    <p class="what">The detail behind Heygo IQ: 13 metrics grouped into four dimensions.</p></div>
+    <h2>Advanced Metrics<span class="tag">4 dimensions · 15 metrics</span></h2>
+    <p class="what">The detail behind Heygo IQ: 15 metrics grouped into four dimensions.</p></div>
     <dl>
-      <dt>How it helps</dt><dd>IQ tells you the score; Advanced Metrics tell you where the points are. Open any dimension to see its metrics and what they mean.</dd>
+      <dt>How it helps</dt><dd>IQ tells you the score; Advanced Metrics tell you where the points are. Open any dimension to see its metrics. Every metric comes with a guide, an animation and a target value, so you can see what high and low scores look like. Switch the radar between Current and Next level to see the gap to the next level.</dd>
       <dt>Where to find it</dt><dd class="where">The radar chart on a segment page — tap any dimension.</dd>
     </dl>
     
-    <div class="dims"><div class="dim"><div class="dim-h"><b>Timing</b></div><p>When you engage the new edge</p><ul><li>Early Edging</li><li>Edge Build</li><li>Weight Release</li></ul></div><div class="dim"><div class="dim-h"><b>Pressure</b></div><p>How steadily pressure builds and releases in the turn</p><ul><li>Pressure Control</li><li>G-Force</li><li>Turn Closure</li><li>Rotation Rate</li></ul></div><div class="dim"><div class="dim-h"><b>Flow</b></div><p>How smoothly edge angle and rhythm connect</p><ul><li>Edge Smoothness</li><li>Rhythm</li><li>Turn Shape</li></ul></div><div class="dim"><div class="dim-h"><b>Similarity</b></div><p>How closely toeside matches heelside</p><ul><li>Velocity Similarity</li><li>Edge Angle Similarity</li><li>Turn Radius Similarity</li></ul></div></div>
+    <div class="dims"><div class="dim"><div class="dim-h"><b>Timing</b></div><p>When you engage the new edge</p><ul><li>Early Edging</li><li>Edge Build</li><li>Weight Release</li></ul></div><div class="dim"><div class="dim-h"><b>Pressure</b></div><p>How steadily pressure builds and releases in the turn</p><ul><li>Pressure Control</li><li>G-Force</li><li>Turn Closure</li><li>Rotation Rate</li></ul></div><div class="dim"><div class="dim-h"><b>Flow</b></div><p>How smoothly edge angle and rhythm connect</p><ul><li>Edge Smoothness</li><li>Rhythm</li><li>Turn Shape</li></ul></div><div class="dim"><div class="dim-h"><b>Similarity</b></div><p>How closely toeside matches heelside</p><ul><li>Velocity Similarity</li><li>Edge Angle Similarity</li><li>Turn Radius Similarity</li><li>Toe Edge Similarity</li><li>Heel Edge Similarity</li></ul></div></div>
   </div>
-  <div class="media"><div class="stage multi" style="--n:4"><div class="row"><figure class="ph"><figcaption>Timing</figcaption><img src="assets/r-m-timing-en.webp" alt="Timing" loading="lazy" width="398" height="742"></figure><figure class="ph"><figcaption>Pressure</figcaption><img src="assets/r-m-pressure-en.webp" alt="Pressure" loading="lazy" width="398" height="742"></figure><figure class="ph"><figcaption>Flow</figcaption><img src="assets/r-m-flow-en.webp" alt="Flow" loading="lazy" width="398" height="742"></figure><figure class="ph"><figcaption>Similarity</figcaption><img src="assets/r-m-similarity-en.webp" alt="Similarity" loading="lazy" width="398" height="742"></figure></div></div><p class="hint">Swipe to see all 4 dimensions →</p></div>
+  <div class="media"><div class="stage multi" style="--n:5"><div class="row"><figure class="ph"><figcaption>Timing</figcaption><img src="assets/r-m-timing-en.webp" alt="Timing" loading="lazy" width="398" height="742"></figure><figure class="ph"><figcaption>Pressure</figcaption><img src="assets/r-m-pressure-en.webp" alt="Pressure" loading="lazy" width="398" height="742"></figure><figure class="ph"><figcaption>Flow</figcaption><img src="assets/r-m-flow-en.webp" alt="Flow" loading="lazy" width="398" height="742"></figure><figure class="ph"><figcaption>Similarity</figcaption><img src="assets/r-m-similarity-en.webp" alt="Similarity" loading="lazy" width="398" height="742"></figure><figure class="ph"><figcaption>Metric Guide</figcaption><img src="assets/r-metric-explain-en.webp" alt="Metric Guide" loading="lazy" width="398" height="742"></figure></div></div><p class="hint">Swipe for the 4 dimensions and metric guides →</p></div>
 </section>
 <section class="feat" id="en-turn">
   <div class="txt">
@@ -386,21 +399,34 @@ footer{text-align:center;padding:24px 20px 40px;color:#8492A6;font-size:12px}
       <dt>How it helps</dt><dd>You don’t have to go looking. A briefing before you start, a report and your best turns after every run, and every voice tip from your ride saved as a card. Want more? Just ask: “Why can’t I finish my heelside turns?” or “What should I work on next run?” It sees every run and day you’ve ridden and remembers past chats, so answers are about you, with drills you can try right away.</dd>
       <dt>Where to find it</dt><dd class="where">The Go tab is the chat, and it works while you ride. On any day, run or segment, tap “Chat with coach” to ask about that exact ride.</dd>
     </dl>
-    <div class="mods m4"><div class="mod"><div class="mod-h"><b>Turn shape, pushed to you</b><span>Finish a run, your turns are already drawn</span></div><ul><li><b>Run N best track</b>After each run, a card shows the best pair of turns from that run, with turn count, top speed and max edge.</li><li><b>Tap for the full track</b>Open the card to replay the whole segment, turn by turn.</li></ul></div><div class="mod"><div class="mod-h"><b>Coach voice, saved in chat</b><span>Heard it in your ear? Read it again later</span></div><ul><li><b>Issue call-outs</b>When the coach spots something mid-ride, you hear it in your earbuds and get a “Coach Voice” card with the time and exact words.</li><li><b>Progress</b>When you fix it, the coach tells you right away, and that goes in the chat too.</li></ul></div><div class="mod"><div class="mod-h"><b>Answers that teach</b><span>Based on your data: the why and the drill</span></div><ul><li><b>The why first</b>Explains what is going on in your own riding today, not generic tips.</li><li><b>Then the drill</b>Step-by-step practice, and how it feels when you get it right.</li></ul></div><div class="mod"><div class="mod-h"><b>Reports and check-ins</b><span>It keeps track of your day</span></div><ul><li><b>Pre-ride briefing</b>When you start: a recap of last time, today’s focus and one key move.</li><li><b>Run report</b>After each run: Heygo IQ, key stats, what to work on next and a matching drill video.</li><li><b>Milestones and care</b>A card when you set a new best in speed, distance and more. After a fall, it checks you’re OK.</li></ul></div></div>
+    <div class="mods m4"><div class="mod"><div class="mod-h"><b>Turn shape, pushed to you</b><span>Finish a run, your turns are already drawn</span></div><ul><li><b>Run N best track</b>After each run, a card shows the best pair of turns from that run, with turn count, top speed and max edge.</li><li><b>Tap for the full track</b>Open the card to replay the whole segment, turn by turn.</li></ul></div><div class="mod"><div class="mod-h"><b>Coach voice, saved in chat</b><span>Heard it in your ear? Read it again later</span></div><ul><li><b>Issue call-outs</b>When the coach spots something mid-ride, you hear it in your earbuds and get a “Coach Voice” card with the time and exact words.</li><li><b>Progress</b>When you fix it, the coach tells you right away, and that goes in the chat too.</li></ul></div><div class="mod"><div class="mod-h"><b>Answers that teach</b><span>Based on your data: the why and the drill</span></div><ul><li><b>The why first</b>Explains what is going on in your own riding today, not generic tips.</li><li><b>Then the drill</b>Step-by-step practice, and how it feels when you get it right.</li><li><b>Demo videos</b>Ask how a move is done and the demo video arrives right in the chat.</li><li><b>Keep asking</b>Suggested follow-up questions under each answer; select any line in a report to ask about it.</li></ul></div><div class="mod"><div class="mod-h"><b>Reports and check-ins</b><span>It keeps track of your day</span></div><ul><li><b>Pre-ride briefing</b>When you start: a recap of last time, today’s focus and one key move.</li><li><b>Run report</b>After each run: Heygo IQ, key stats, what to work on next and a matching drill video.</li><li><b>Milestones and care</b>A card when you set a new best in speed, distance and more. After a fall, it checks you’re OK.</li></ul></div></div>
   </div>
   <div class="media"><div class="stage multi" style="--n:5"><div class="row"><figure class="ph"><figcaption>Best Turn Shape</figcaption><img src="assets/r-chatturn-en.webp" alt="Best Turn Shape" loading="lazy" width="398" height="742"></figure><figure class="ph"><figcaption>Coach Voice Cards</figcaption><img src="assets/r-chatvoice-en.webp" alt="Coach Voice Cards" loading="lazy" width="398" height="742"></figure><figure class="ph"><figcaption>Teaching Answer</figcaption><img src="assets/r-chatteach-en.webp" alt="Teaching Answer" loading="lazy" width="398" height="742"></figure><figure class="ph"><figcaption>Briefing · Report</figcaption><img src="assets/r-chatbrief-en.webp" alt="Briefing · Report" loading="lazy" width="398" height="742"></figure><figure class="ph"><figcaption>Milestone · Ask</figcaption><img src="assets/r-chatride-en.webp" alt="Milestone · Ask" loading="lazy" width="398" height="742"></figure></div></div><p class="hint">Swipe for more screens →</p></div>
 </section>
-<section class="feat wide" id="en-voice">
+<section class="feat wide" id="en-training">
   <div class="txt">
     <div class="head"><div class="num">09</div>
+    <h2>Training Goals<span class="tag">One move at a time</span></h2>
+    <p class="what">Heygo picks the one move most worth practising from your recent runs and coaches you through it, before, during and after every run, until you nail it.</p></div>
+    <dl>
+      <dt>How it helps</dt><dd>The coach suggests a training goal in chat, such as “Earlier edge change”, “Round turn shape” or “Progressive edging”, with a breakdown of the move and how to practise it. Not the one for you? Swap it. Once you start, you get the key point before each run, a voice check-in in your earbuds when you stop, and a training card after every run: did you hit the goal line, and how far have you come from where you started. Hit the goal line on 3 runs (not necessarily in a row) and the goal is complete. Keep going to lock it in.</dd>
+      <dt>Where to find it</dt><dd class="where">The training card on Go. My training shows every run, the trend, milestones and whether you hit the goal, with the move breakdown always one tap away.</dd>
+    </dl>
+    <div class="mods"><div class="mod"><div class="mod-h"><b>Suggest</b><span>Straight from your data</span></div><ul><li><b>One move to work on</b>From your recent runs, the one move holding you back most. One at a time.</li><li><b>How to practise it</b>Each goal comes with a breakdown, drills and a teaching video.</li></ul></div><div class="mod"><div class="mod-h"><b>Coach</b><span>Never mid-turn</span></div><ul><li><b>Before you ride</b>A reminder of what this run is for.</li><li><b>When you stop</b>A voice check-in: better, or keep looking for the feel.</li></ul></div><div class="mod"><div class="mod-h"><b>Feedback</b><span>Progress you can see</span></div><ul><li><b>After every run</b>How this run went and how close you are to the goal line.</li><li><b>My training</b>Trend chart, milestones and the run you nailed it.</li></ul></div></div>
+  </div>
+  <div class="media"><div class="stage multi" style="--n:4"><div class="row"><figure class="ph"><figcaption>Training Suggestion</figcaption><img src="assets/r-train-rec-en.webp" alt="Training Suggestion" loading="lazy" width="398" height="742"></figure><figure class="ph"><figcaption>Training Feedback</figcaption><img src="assets/r-train-feedback-en.webp" alt="Training Feedback" loading="lazy" width="398" height="742"></figure><figure class="ph"><figcaption>My training</figcaption><img src="assets/r-train-record-en.webp" alt="My training" loading="lazy" width="398" height="742"></figure><figure class="ph"><figcaption>Technique guide</figcaption><img src="assets/r-train-teach-en.webp" alt="Technique guide" loading="lazy" width="398" height="742"></figure></div></div><p class="hint">Swipe for more screens →</p></div>
+</section>
+<section class="feat wide" id="en-voice">
+  <div class="txt">
+    <div class="head"><div class="num">10</div>
     <h2>Real-Time Voice<span class="tag">Heygo Voice</span></h2>
     <p class="what">Put in your earbuds and hear your coach while you ride.</p></div>
     <dl>
       <dt>How it helps</dt><dd>Your coach in your ear — no phone needed. Three modules: Coach helps you fix things as you ride, Updates keep you posted on how you’re doing, and Care looks out for you when you ride alone.</dd>
-      <dt>Where to find it</dt><dd class="where">Start riding from Go. Pick a Coach Mode: Detailed (the most feedback), Brief (only when it matters) or Silent (review after).</dd>
+      <dt>Where to find it</dt><dd class="where">Tap Start riding on the device sheet or on Go. Pick a Coach Mode: Detailed (the most feedback), Brief (only when it matters) or Silent (review after).</dd>
     </dl>
     
-    <div class="mods"><div class="mod"><div class="mod-h"><b>Coach</b><span>Fix it while you ride — like a coach beside you</span></div><ul><li><b>Issue call-outs</b>Tells you what’s off and what to try next — after you stop, never mid-turn.</li><li><b>Fixed it</b>The moment you correct it, you hear “that’s it.”</li><li><b>Still there</b>If the same issue keeps coming back, it explains it a different way.</li><li><b>Lift-ride report</b>Reads your last run’s report to you on the chairlift.</li></ul></div><div class="mod"><div class="mod-h"><b>Updates</b><span>Know how you’re doing without looking at your phone</span></div><ul><li><b>Start of ride</b>A quick kickoff so you know recording has started.</li><li><b>Milestones</b>Turns, distance, runs, speed and vert — called out as you hit them.</li><li><b>End-of-run comment</b>One line to sum up every run.</li><li><b>Battery alert</b>A heads-up when your sensors are running low.</li></ul></div><div class="mod"><div class="mod-h"><b>Care</b><span>Riding alone, still looked after</span></div><ul><li><b>Fall check</b>After a fall: “Are you OK?”</li><li><b>Rest reminder</b>Been riding too long? Time for a break.</li></ul></div></div>
+    <div class="mods"><div class="mod"><div class="mod-h"><b>Coach</b><span>Fix it while you ride — like a coach beside you</span></div><ul><li><b>Issue call-outs</b>Tells you what’s off and what to try next — after you stop, never mid-turn.</li><li><b>Fixed it</b>The moment you correct it, you hear “that’s it.”</li><li><b>Still there</b>If the same issue keeps coming back, it explains it a different way.</li><li><b>Lift-ride report</b>Reads your last run’s report to you on the chairlift.</li><li><b>Training check-in</b>With a training goal on, tells you how the run went when you stop.</li></ul></div><div class="mod"><div class="mod-h"><b>Updates</b><span>Know how you’re doing without looking at your phone</span></div><ul><li><b>Start of ride</b>A quick kickoff so you know recording has started.</li><li><b>Milestones</b>Turns, distance, runs, speed and vert — called out as you hit them.</li><li><b>End-of-run comment</b>One line to sum up every run.</li><li><b>Battery alert</b>A heads-up when your sensors are running low.</li><li><b>Wear check</b>Sensors on upside down? You hear about it right away, before a whole run is wasted.</li></ul></div><div class="mod"><div class="mod-h"><b>Care</b><span>Riding alone, still looked after</span></div><ul><li><b>Fall check</b>After a fall: “Are you OK?”</li><li><b>Rest reminder</b>Been riding too long? Time for a break.</li></ul></div></div>
   </div>
   <div class="media"><div class="stage" style="--n:1"><div class="row"><figure class="ph"><figcaption>Coach Mode</figcaption><img src="assets/r-voice-en.webp" alt="Coach Mode" loading="lazy" width="398" height="742"></figure></div></div></div>
 </section>
